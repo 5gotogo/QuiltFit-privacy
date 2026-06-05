@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for QuiltFit.">
+    <meta name="theme-color" content="#12365d">
+    <title>Privacy Policy - QuiltFit</title>
+    <style>
+        :root {
+            --navy: #0f2b49;
+            --blue: #245591;
+            --ink: #1f1b18;
+            --paper: #faf7f2;
+            --line: #e6ded3;
+            --lilac: #c8a7ff;
+            --purple: #815cc9;
+            --green: #78a27d;
+            --shadow: 0 18px 50px rgba(15, 43, 73, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            color: var(--ink);
+            background: var(--paper);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .top {
+            color: #fff;
+            background:
+                linear-gradient(135deg, rgba(15, 43, 73, 0.95), rgba(36, 85, 145, 0.9)),
+                var(--navy);
+            padding: 26px clamp(20px, 5vw, 64px) 74px;
+        }
+
+        .nav {
+            max-width: 920px;
+            margin: 0 auto 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 850;
+        }
+
+        .brand-mark {
+            width: 28px;
+            height: 28px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3px;
+        }
+
+        .brand-mark span {
+            border-radius: 3px;
+            background: var(--lilac);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+            font-weight: 750;
+        }
+
+        .nav-links a {
+            border-radius: 8px;
+            padding: 9px 12px;
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .header {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            color: var(--lilac);
+            font-size: 0.84rem;
+            font-weight: 850;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            max-width: 760px;
+            font-size: clamp(3rem, 8vw, 6.2rem);
+            line-height: 0.96;
+            letter-spacing: 0;
+            margin-bottom: 22px;
+        }
+
+        .header p {
+            max-width: 680px;
+            color: rgba(255, 255, 255, 0.78);
+            font-size: 1.2rem;
+        }
+
+        .wrap {
+            max-width: 920px;
+            margin: -38px auto 0;
+            padding: 0 20px 56px;
+        }
+
+        .content {
+            border-radius: 8px;
+            background: #fff;
+            border: 1px solid var(--line);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .effective-date {
+            padding: 18px 24px;
+            color: var(--navy);
+            background: #eee7ff;
+            font-weight: 850;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .intro {
+            padding: 26px 24px 6px;
+            color: #5f5751;
+            font-size: 1.06rem;
+        }
+
+        .section {
+            padding: 30px 24px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section:last-child {
+            border-bottom: 0;
+        }
+
+        h2 {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--navy);
+            font-size: clamp(1.45rem, 3vw, 1.9rem);
+            line-height: 1.2;
+            margin-bottom: 14px;
+        }
+
+        .section-number {
+            flex: 0 0 auto;
+            width: 34px;
+            height: 34px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: var(--navy);
+            background: var(--lilac);
+            font-size: 0.9rem;
+            font-weight: 900;
+        }
+
+        .section p {
+            color: #5f5751;
+            margin-bottom: 14px;
+        }
+
+        .highlight-box {
+            border-left: 4px solid var(--green);
+            border-radius: 8px;
+            background: #edf5ee;
+            padding: 18px;
+            margin: 18px 0;
+        }
+
+        .highlight-box h3 {
+            color: #355c39;
+            font-size: 1.12rem;
+            margin-bottom: 6px;
+        }
+
+        ul {
+            padding-left: 20px;
+            color: #5f5751;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .contact-info {
+            border-radius: 8px;
+            background: var(--navy);
+            color: #fff;
+            padding: 20px;
+            margin-top: 16px;
+        }
+
+        .contact-info a {
+            color: #fff;
+            font-weight: 850;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 28px 20px 42px;
+            color: #6b625a;
+        }
+
+        .footer a {
+            color: var(--purple);
+            font-weight: 800;
+        }
+
+        @media (max-width: 680px) {
+            .top {
+                padding: 18px 18px 64px;
+            }
+
+            .nav {
+                align-items: flex-start;
+                margin-bottom: 46px;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+
+            .wrap {
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
+            .section,
+            .intro,
+            .effective-date {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+
+            h2 {
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="top">
+        <nav class="nav" aria-label="Primary navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </span>
+                QuiltFit
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="apple-review-support.html">App Support</a>
+            </div>
+        </nav>
+        <div class="header">
+            <p class="eyebrow">Privacy Policy</p>
+            <h1>QuiltFit Privacy Policy</h1>
+            <p>QuiltFit is designed for private quilt planning. Your projects, fabric choices, cutting progress, and sewing progress are treated as your personal creative work.</p>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <article class="content">
+            <div class="effective-date">Effective Date: June 5, 2026 | Last Updated: June 5, 2026</div>
+
+            <p class="intro">
+                QuiltFit ("we", "our", or "us") values your privacy. This Privacy Policy explains how data is handled when you use the QuiltFit mobile application.
+            </p>
+
+            <section class="section">
+                <h2><span class="section-number">1</span>Data Collection</h2>
+                <div class="highlight-box">
+                    <h3>We do not collect personal data.</h3>
+                    <p>QuiltFit does not require an account and does not collect names, email addresses, location data, contacts, or other personal identifiers.</p>
+                </div>
+                <p>QuiltFit does not use analytics services, personalized advertising, or third-party tracking tools.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">2</span>Project Data</h2>
+                <p>The quilt projects you create may include project names, fabric names, fabric colors, block layouts, size settings, yardage calculations, cutting progress, shopping list status, and sewing progress.</p>
+                <p>This project data is stored locally on your device and is used only to provide the app's quilt planning features.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">3</span>Data Storage</h2>
+                <p>All QuiltFit project data stays on your device unless you choose to export or share information using iOS sharing features.</p>
+                <p>If you delete the app, locally stored QuiltFit data may also be deleted unless it has been preserved through your own device backup settings.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">4</span>No Third-Party Sharing</h2>
+                <p>We do not sell, rent, or share personal information with third parties because QuiltFit does not collect personal information.</p>
+                <p>When you use an export or share option, you control the content and destination selected through the system share sheet.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">5</span>App Permissions</h2>
+                <p>QuiltFit is designed to operate with minimal permissions. The app may use system features only when needed for user-initiated actions, such as exporting or sharing a shopping list.</p>
+                <ul>
+                    <li>Local storage: Used to save quilt projects, fabric plans, and progress on your device.</li>
+                    <li>Share/export access: Used only when you choose to export or share project information.</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">6</span>No Account Required</h2>
+                <p>You do not need to create an account, sign in, or provide personal details to use QuiltFit.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">7</span>Children's Privacy</h2>
+                <p>QuiltFit is a craft planning tool and is not directed at children under 13. We do not knowingly collect data from children.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">8</span>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy if QuiltFit features change. Updates will be posted on this page with a revised effective date.</p>
+            </section>
+
+            <section class="section">
+                <h2><span class="section-number">9</span>Contact Us</h2>
+                <p>If you have questions about this Privacy Policy or your data, contact us:</p>
+                <div class="contact-info">
+                    <p>Email: <a href="mailto:298030287@qq.com">298030287@qq.com</a></p>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 QuiltFit. All rights reserved.</p>
+        <p>Developed by <strong>JiaBao Dai</strong> | <a href="index.html">Back to Home</a></p>
+    </footer>
+</body>
+</html>
